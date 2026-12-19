@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, I'm Haseeb Samee 👋
 
-<!--
-**haseebsamee/haseebsamee** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 First Semester Computer Science Student at **NUST, Pakistan**.
 
-Here are some ideas to get you started:
+💻 Interested in Programming, Software Development, and Problem Solving.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌱 Currently learning **C++** and building my programming fundamentals.
+
+🚀 Exploring new technologies and working on projects as I grow as a developer.
+
+### 💻 Technologies & Tools
+- C++
+- Git & GitHub
+
+### 🎯 Current Goals
+- Strengthen my programming fundamentals.
+- Improve problem-solving skills.
+- Learn Data Structures and Algorithms.
+- Build practical software projects.
+- Contribute to open-source projects.
+
+### 🤝 Connect With Me
+- GitHub: [@haseebsamee](https://github.com/haseebsamee)
+
+---
+
+*Learning, building, and improving one step at a time.*
